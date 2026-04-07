@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+
+# Data (DO NOT upload raw dataset)
+data/raw/
+data/processed/
+
+# Models (optional - can skip if large)
+models/*.pkl
+
+# Environment
+venv/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data
+data/raw/
+data/processed/
+
+# Models
+models/
+
+# Large files
+*.csv
+*.pkl
