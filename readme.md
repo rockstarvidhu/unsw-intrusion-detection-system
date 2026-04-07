@@ -139,6 +139,10 @@ An interactive dashboard allows users to:
 * Run real-time predictions
 * Visualize attack distribution
 * Understand model outputs
+  <img width="1860" height="820" alt="image" src="https://github.com/user-attachments/assets/775d8999-c212-4345-b816-4afce7b84e62" />
+  <img width="1832" height="848" alt="image" src="https://github.com/user-attachments/assets/09644d16-b12d-4971-bf34-e5681c34c4c1" />
+
+
 
 ### Run Dashboard:
 
@@ -191,7 +195,7 @@ This project uses the **UNSW-NB15 dataset**, a modern benchmark dataset for netw
 * Includes multiple attack categories
 * Designed for evaluating IDS systems
 
-*(Add dataset link here instead of uploading it)*
+*https://www.kaggle.com/datasets/mrwellsdavid/unsw-nb15*
 
 ---
 
@@ -215,7 +219,7 @@ This project uses the **UNSW-NB15 dataset**, a modern benchmark dataset for netw
 
 ## 👨‍💻 Author
 
-Your Name
+Vidhu Vinod
 
 ---
 
