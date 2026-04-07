@@ -27,3 +27,8 @@ models/
 # Large files
 *.csv
 *.pkl
+
+
+processed/X_train.csv
+processed/X_test.csv
+models/*.pkl
