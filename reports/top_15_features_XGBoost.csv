@@ -1,0 +1,16 @@
+feature,importance
+sttl,0.30645758
+ct_dst_sport_ltm,0.13916078
+state_INT,0.11105812
+service_ftp-data,0.08756706
+ct_state_ttl,0.06321545
+service_dns,0.052040443
+proto_udp,0.035983805
+service_http,0.02517059
+proto_unas,0.018356722
+ct_dst_src_ltm,0.016167417
+dbytes,0.012418734
+dttl,0.010890359
+service_-,0.008855656
+proto_ipv6,0.008223261
+proto_ospf,0.008105323
